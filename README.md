@@ -2,6 +2,10 @@
 
 # Laravel Go Auto Translate
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-auto-translate?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-auto-translate/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-auto-translate/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-auto-translate/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-auto-translate?style=flat-square)](LICENSE.md)
+
 Machine translation for [Laravel for Go](https://go.laravel.com) through [MyMemory](https://mymemory.translated.net) (free, no API key): protected terms, `` `code` ``, `vendor/package` ids and CamelCase identifiers are kept verbatim; text over 450 bytes is sent sentence by sentence; quota warnings become a `*QuotaError` with the seconds until the reset; results are cached so the same text never spends the quota twice.
 
 Go port of [jeffersongoncalves/laravel-auto-translate](https://github.com/jeffersongoncalves/laravel-auto-translate).
